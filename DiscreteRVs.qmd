@@ -749,7 +749,7 @@ The mean of geometric distribution is smaller then its variance.
 The Poisson random variable is widely-used to count the number of events occurring in a given interval of time. It is not the only random variable appropriate for count variables but the most popular one. Here are a few examples of random variable we treat as poisson random variables.
 
 * the number of cars passing an observation point, located on a long stretch of straight road, over a 10 minute interval.
-* the number of calls received in the University's IT helpline complaining about BB access problems in a day.
+* the number of calls received in the University's IT helpline complaining about access problems to the virtual environment in a day.
 * the number of customers entering a store between 3 and 4pm.
 * the number of travellers arriving at the airport's security check between 5 and 6am.
 * the number of visitors to a website in a 10 second interval.
@@ -787,8 +787,8 @@ Therefore the probability to have 2 visitors is around 8.5\%. The probability of
 
 You can see from the above calculation that calculating cumulative densities can become very burdensome when you are looking at $P(x)$ with very large values of x as you have to sum up $x$ terms. The EXCEL function that facilitates the calculation of poisson probabilities is the poisson.dist(x,mean,cumulative) function. The above probabilities could be calculated in EXCEL with the following function calls.
 
-1. $p\left( 2\right) $ "=POISSON.DIST(2,5,FALSE)"
-2. $P\left( 2\right) $ "=POISSON.DIST(2,5,TRUE)"
+1. $p\left( 2\right)$ "=POISSON.DIST(2,5,FALSE)"
+2. $P\left( 2\right)$ "=POISSON.DIST(2,5,TRUE)"
 
 In the function call "mean" stands for the $\lambda$ parameter and "cumulative" is an indication whether you want to calculate the pmf ("FALSE") or the cdf ("TRUE").
 
