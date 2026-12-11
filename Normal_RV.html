@@ -435,7 +435,7 @@ window.Quarto = {
 <section id="calculating-probabilities-when-zsim-n01" class="level3" data-number="11.6.2">
 <h3 data-number="11.6.2" class="anchored" data-anchor-id="calculating-probabilities-when-zsim-n01"><span class="header-section-number">11.6.2</span> Calculating probabilities when <span class="math inline">\(Z\sim N(0,1)\)</span></h3>
 <p>Armed with these properties we can now use the “standard normal” table of probabilities. You can download the table with values for <span class="math inline">\(\phi(z)\)</span> from <a href="data/NormalTable.pdf">here</a>. These are exactly the tables which you will be expected to use in any examinations. You will find such tables in any statistics textbook or you can look for them online.</p>
-<p>The probabilities provided by this table are of the form <span class="math inline">\(\Pr (Z\leq z)=\Phi (z)\)</span>, for values of $-&lt;z&lt;$. In practice the tables rarely go beyond <span class="math inline">\(|z|=3\)</span> as the probabilities in the tail get very small. Also, some tables will only show $0&lt;z&lt;$ as all other probabilities can be deduced from the symmetry property. Therefore, you should be carefully check the value range of <span class="math inline">\(z\)</span> before you use the table.</p>
+<p>The probabilities provided by this table are of the form <span class="math inline">\(\Pr (Z\leq z)=\Phi (z)\)</span>, for values of <span class="math inline">\(-\infty&lt;z&lt;\infty\)</span>. In practice the tables rarely go beyond <span class="math inline">\(|z|=3\)</span> as the probabilities in the tail get very small. Also, some tables will only show <span class="math inline">\(0&lt;z&lt;\infty\)</span> as all other probabilities can be deduced from the symmetry property. Therefore, you should be carefully check the value range of <span class="math inline">\(z\)</span> before you use the table.</p>
 <p>For example, using the downloadable table above, you should understand <span class="math inline">\(\Pr (Z\leq 0]=0.5000\)</span>.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -700,19 +700,19 @@ Solution
 </section>
 <section id="random-number-generators" class="level2" data-number="11.7">
 <h2 data-number="11.7" class="anchored" data-anchor-id="random-number-generators"><span class="header-section-number">11.7</span> Random Number Generators</h2>
-<p>You may have heard of random number generators. They are little machines built into your software, for instance EXCEL. If you enter into an EXCEL cell you will get a random number between 0 and 1. This is designed to be a random draw from a uniform distribution but you can also draw random numbers from other distributions. They are typically created on the basis of random numbers from a uniform distribution.</p>
+<p>You may have heard of random number generators. They are little machines built into your software, for instance EXCEL. If you enter “=RAND()” into an EXCEL cell you will get a random number between 0 and 1. This is designed to be a random draw from a uniform distribution but you can also draw random numbers from other distributions. They are typically created on the basis of random numbers from a uniform distribution.</p>
 <p>For instance, imagine you want to draw a random fraw from a normal distribution with mean 2 and variance 3. Now consider the following function calls in EXCEL:</p>
 <ul>
-<li>A: </li>
-<li>B: </li>
-<li>C: </li>
-<li>D: </li>
-<li>E: </li>
-<li>F: </li>
+<li>A: “=NORM.INV(RAND(),2,SQRT(3))”</li>
+<li>B: “=NORM.INV(RAND(),2,3)”</li>
+<li>C: “=NORM.DIST(RAND(),2,SQRT(3),0)”</li>
+<li>D: “=NORM.DIST(RAND(),2,3,0)”</li>
+<li>E: “=NORM.DIST(RAND(),2,SQRT(3),1)”</li>
+<li>F: “=NORM.DIST(RAND(),2,3,1)”</li>
 </ul>
 <p>Which of these options actually does deliver a random draw from <span class="math inline">\(N(2,3)\)</span>?</p>
-<div id="radio_EPCAWYHVKO" class="webex-radiogroup">
-<label><input type="radio" autocomplete="off" name="radio_EPCAWYHVKO" value="answer"> <span>Option A</span></label><label><input type="radio" autocomplete="off" name="radio_EPCAWYHVKO" value=""> <span>Option B</span></label><label><input type="radio" autocomplete="off" name="radio_EPCAWYHVKO" value=""> <span>Option C</span></label><label><input type="radio" autocomplete="off" name="radio_EPCAWYHVKO" value=""> <span>Option D</span></label><label><input type="radio" autocomplete="off" name="radio_EPCAWYHVKO" value=""> <span>Option E</span></label><label><input type="radio" autocomplete="off" name="radio_EPCAWYHVKO" value=""> <span>Option F</span></label>
+<div id="radio_WQTWMCHKFG" class="webex-radiogroup">
+<label><input type="radio" autocomplete="off" name="radio_WQTWMCHKFG" value="answer"> <span>Option A</span></label><label><input type="radio" autocomplete="off" name="radio_WQTWMCHKFG" value=""> <span>Option B</span></label><label><input type="radio" autocomplete="off" name="radio_WQTWMCHKFG" value=""> <span>Option C</span></label><label><input type="radio" autocomplete="off" name="radio_WQTWMCHKFG" value=""> <span>Option D</span></label><label><input type="radio" autocomplete="off" name="radio_WQTWMCHKFG" value=""> <span>Option E</span></label><label><input type="radio" autocomplete="off" name="radio_WQTWMCHKFG" value=""> <span>Option F</span></label>
 </div>
 <div class="webex-solution">
 <button>
