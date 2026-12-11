@@ -403,6 +403,43 @@ Thus, $\Pr \left( Y=5\right) =1-0.5899-0.0137=0.3964$.
 :::
 
 
+
+## Random Number Generators
+You may have heard of random number generators. They are little machines built into your software, for instance EXCEL. If you enter \code{=RAND()} into an EXCEL cell you will get a random number between 0 and 1. This is designed to be a random draw from a uniform distribution but you can also draw random numbers from other distributions. They are typically created on the basis of random numbers from a uniform distribution. 
+
+For instance, imagine you want to draw a random fraw from a normal distribution with mean 2 and variance 3. Now consider the following function calls in EXCEL:
+
+* A: \code{=NORM.INV(RAND(),2,SQRT(3))}
+* B: \code{=NORM.INV(RAND(),2,3)}
+* C: \code{=NORM.DIST(RAND(),2,SQRT(3),0)}
+* D: \code{=NORM.DIST(RAND(),2,3,0)}
+* E: \code{=NORM.DIST(RAND(),2,SQRT(3),1)}
+* F: \code{=NORM.DIST(RAND(),2,3,1)}
+
+Which of these options actually does deliver a random draw from $N(2,3)$?
+
+```{r}
+#| echo: false
+opts_p <- c(
+   answer = "Option A","Option B","Option C","Option D","Option E","Option F"
+)
+```
+
+`r longmcq(opts_p)`
+
+`r hide("Hint")`
+
+This is a challenging task. Note that \code{RAND()} is an input into these function calls and this will deliver a random number in the $(0,1)$ interval drawn from a uniform distribution. You will also have to revise what \code{=NORM.INV()}, \code{=NORM.DIST( ,0)} and \code{=NORM.DIST(, 1)} do (see above). One is used to calculate a $pdf$ and the other to calculate a $cdf$. Which takes a value in the $(0,1)$ interval? This will help you.
+
+`r unhide()`
+
+As it turns out, generating random numbers is actually quite hard ... really hard ... like hard HARD!!! The video below discusses why that is so. It turns out that the random numbers you get in EXCEL is not really random and therefore they are often called pseudo random numbers. That is also explained in the video. Watch this video to be amazed to what lengths one can go to either exploit the non-randomness of such pseudo-random numbers or in fact to produce better random numbers. 
+
+{{< video https://www.youtube.com/watch?v=uXuQF_PPg5U >}}
+
+
+
+
 ## Additional Resources
 
 * Fairly formal information on the Normal distribution can be found on [Wolfram MathWorld](http://mathworld.wolfram.com/NormalDistribution.html) and on [Wikipedia](http://en.wikipedia.org/wiki/Normal_distribution).
@@ -410,8 +447,5 @@ Thus, $\Pr \left( Y=5\right) =1-0.5899-0.0137=0.3964$.
 * A clip which goes through a few examples of calculating normal probabilities using a Table can be found [here](http://www.youtube.com/watch?v=Ps15UaIKQpU&feature=share&list=PLW7MJJThJQQs3djo1EL6KCRFeCa6wpfYY).
 * How to use EXCEL to calculate probabilities is demonstrated [here](http://www.youtube.com/watch?v=j27Dl-vV9do).
 * You want to learn how to pronounce greek letters. This is a [useful guide](https://www.thoughtco.com/the-greek-alphabet-1705558)
-
-
-
 
 

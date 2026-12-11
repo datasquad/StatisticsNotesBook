@@ -67,7 +67,7 @@ Below is a pdf for a random variable which is defined on the interval between 15
  
 1. Match the area
 
-For example, $Pr(150 < X \leq 160) = $ Area 1 
+For example, $Pr(150 < X \leq 160) =$ Area 1 
 
 $Pr(160 < X \leq 170) =$ Area `r fitb(2)`
 
@@ -920,9 +920,5 @@ $E(X) =$ `r fitb(0.4)`
 * Wikipedia: [Exponential Distribution](https://en.wikipedia.org/wiki/Exponential_distribution), but note that they use slightly different notation in terms of the parameter of the exponential distribution. They use $\lambda$ which is related to our $\theta$ in the following way,  $\lambda=\frac{1}{\theta}$
 * Wolfram MathWorld: [Exponential Distribution](https://mathworld.wolfram.com/ExponentialDistribution.html), but note that they use slightly different notation in terms of the parameter of the exponential distribution. They use $\lambda$ which is related to our $\theta$ in the following way, $\lambda=\frac{1}{\theta}$.
 * How to use EXCEL to calculate probabilities from an exponential distribution. Here is the link to the [first clip](https://www.youtube.com/watch?v=7SixLei1L_8&ab_channel=RalfBecker).
-
-
-
-
 
 

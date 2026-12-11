@@ -882,8 +882,8 @@ Hint
 \end{equation*}\]</span></p>
 <p>This is a standard application of the formula for the pmf of a geometric r.v.</p>
 <p>How would you interpret <span class="math inline">\(p(3)\)</span>?</p>
-<div id="radio_CBWXXOQLGS" class="webex-radiogroup">
-<label><input type="radio" autocomplete="off" name="radio_CBWXXOQLGS" value=""> <span>The probability that the next three launches fail</span></label><label><input type="radio" autocomplete="off" name="radio_CBWXXOQLGS" value=""> <span>The probability that the next three launches are successful.</span></label><label><input type="radio" autocomplete="off" name="radio_CBWXXOQLGS" value=""> <span>The probability that latest the 3rd next launch fails.</span></label><label><input type="radio" autocomplete="off" name="radio_CBWXXOQLGS" value="answer"> <span>The probability that the 3rd launch is the next failure.</span></label><label><input type="radio" autocomplete="off" name="radio_CBWXXOQLGS" value=""> <span>The probability that the 3rd launch is successful.</span></label>
+<div id="radio_URQDNAPKSS" class="webex-radiogroup">
+<label><input type="radio" autocomplete="off" name="radio_URQDNAPKSS" value=""> <span>The probability that the next three launches fail</span></label><label><input type="radio" autocomplete="off" name="radio_URQDNAPKSS" value=""> <span>The probability that the next three launches are successful.</span></label><label><input type="radio" autocomplete="off" name="radio_URQDNAPKSS" value=""> <span>The probability that latest the 3rd next launch fails.</span></label><label><input type="radio" autocomplete="off" name="radio_URQDNAPKSS" value="answer"> <span>The probability that the 3rd launch is the next failure.</span></label><label><input type="radio" autocomplete="off" name="radio_URQDNAPKSS" value=""> <span>The probability that the 3rd launch is successful.</span></label>
 </div>
 <div class="webex-solution">
 <button>
@@ -916,7 +916,7 @@ Solution
 <p>The Poisson random variable is widely-used to count the number of events occurring in a given interval of time. It is not the only random variable appropriate for count variables but the most popular one. Here are a few examples of random variable we treat as poisson random variables.</p>
 <ul>
 <li>the number of cars passing an observation point, located on a long stretch of straight road, over a 10 minute interval.</li>
-<li>the number of calls received in the University’s IT helpline complaining about BB access problems in a day.</li>
+<li>the number of calls received in the University’s IT helpline complaining about access problems to the virtual environment in a day.</li>
 <li>the number of customers entering a store between 3 and 4pm.</li>
 <li>the number of travellers arriving at the airport’s security check between 5 and 6am.</li>
 <li>the number of visitors to a website in a 10 second interval.</li>
@@ -953,8 +953,8 @@ Solution
 <div class="callout-body-container callout-body">
 <p>You can see from the above calculation that calculating cumulative densities can become very burdensome when you are looking at <span class="math inline">\(P(x)\)</span> with very large values of x as you have to sum up <span class="math inline">\(x\)</span> terms. The EXCEL function that facilitates the calculation of poisson probabilities is the poisson.dist(x,mean,cumulative) function. The above probabilities could be calculated in EXCEL with the following function calls.</p>
 <ol type="1">
-<li>$p( 2) $ “=POISSON.DIST(2,5,FALSE)”</li>
-<li>$P( 2) $ “=POISSON.DIST(2,5,TRUE)”</li>
+<li><span class="math inline">\(p\left( 2\right)\)</span> “=POISSON.DIST(2,5,FALSE)”</li>
+<li><span class="math inline">\(P\left( 2\right)\)</span> “=POISSON.DIST(2,5,TRUE)”</li>
 </ol>
 <p>In the function call “mean” stands for the <span class="math inline">\(\lambda\)</span> parameter and “cumulative” is an indication whether you want to calculate the pmf (“FALSE”) or the cdf (“TRUE”).</p>
 </div>
