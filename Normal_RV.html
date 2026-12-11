@@ -711,14 +711,14 @@ Solution
 <li>F: “=NORM.DIST(RAND(),2,3,1)”</li>
 </ul>
 <p>Which of these options actually does deliver a random draw from <span class="math inline">\(N(2,3)\)</span>?</p>
-<div id="radio_WQTWMCHKFG" class="webex-radiogroup">
-<label><input type="radio" autocomplete="off" name="radio_WQTWMCHKFG" value="answer"> <span>Option A</span></label><label><input type="radio" autocomplete="off" name="radio_WQTWMCHKFG" value=""> <span>Option B</span></label><label><input type="radio" autocomplete="off" name="radio_WQTWMCHKFG" value=""> <span>Option C</span></label><label><input type="radio" autocomplete="off" name="radio_WQTWMCHKFG" value=""> <span>Option D</span></label><label><input type="radio" autocomplete="off" name="radio_WQTWMCHKFG" value=""> <span>Option E</span></label><label><input type="radio" autocomplete="off" name="radio_WQTWMCHKFG" value=""> <span>Option F</span></label>
+<div id="radio_QBLYNKJTRS" class="webex-radiogroup">
+<label><input type="radio" autocomplete="off" name="radio_QBLYNKJTRS" value="answer"> <span>Option A</span></label><label><input type="radio" autocomplete="off" name="radio_QBLYNKJTRS" value=""> <span>Option B</span></label><label><input type="radio" autocomplete="off" name="radio_QBLYNKJTRS" value=""> <span>Option C</span></label><label><input type="radio" autocomplete="off" name="radio_QBLYNKJTRS" value=""> <span>Option D</span></label><label><input type="radio" autocomplete="off" name="radio_QBLYNKJTRS" value=""> <span>Option E</span></label><label><input type="radio" autocomplete="off" name="radio_QBLYNKJTRS" value=""> <span>Option F</span></label>
 </div>
 <div class="webex-solution">
 <button>
 Hint
 </button>
-<p>This is a challenging task. Note that is an input into these function calls and this will deliver a random number in the <span class="math inline">\((0,1)\)</span> interval drawn from a uniform distribution. You will also have to revise what , and do (see above). One is used to calculate a <span class="math inline">\(pdf\)</span> and the other to calculate a <span class="math inline">\(cdf\)</span>. Which takes a value in the <span class="math inline">\((0,1)\)</span> interval? This will help you.</p>
+<p>This is a challenging task. Note that “RAND()” is an input into these function calls and this will deliver a random number in the <span class="math inline">\((0,1)\)</span> interval drawn from a uniform distribution. You will also have to revise what “=NORM.INV()”, “=NORM.DIST( ,0)” and “=NORM.DIST(, 1)” do (see above). One is used to calculate a <span class="math inline">\(pdf\)</span> and the other to calculate a <span class="math inline">\(cdf\)</span>. Which takes a value in the <span class="math inline">\((0,1)\)</span> interval? This will help you.</p>
 </div>
 <p>As it turns out, generating random numbers is actually quite hard … really hard … like hard HARD!!! The video below discusses why that is so. It turns out that the random numbers you get in EXCEL is not really random and therefore they are often called pseudo random numbers. That is also explained in the video. Watch this video to be amazed to what lengths one can go to either exploit the non-randomness of such pseudo-random numbers or in fact to produce better random numbers.</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/uXuQF_PPg5U" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
